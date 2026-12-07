@@ -106,7 +106,7 @@ jobs:
           PY
 
       - name: Set up MATLAB R2024a or newer
-        uses: matlab-actions/setup-matlab@f9e43010f1ae678f7cfa0542fe2a4f60f7d1ad8d # v3
+        uses: matlab-actions/setup-matlab@561cd5a9cb2e0fad85552fa38f63101ac36c8e17 # v3
         with:
           release: R2024a
 
@@ -212,7 +212,7 @@ jobs:
           test -z "$(git status --porcelain)"
 
       - name: Set up MATLAB R2024a
-        uses: matlab-actions/setup-matlab@f9e43010f1ae678f7cfa0542fe2a4f60f7d1ad8d # v3
+        uses: matlab-actions/setup-matlab@561cd5a9cb2e0fad85552fa38f63101ac36c8e17 # v3
         with:
           release: R2024a
 
