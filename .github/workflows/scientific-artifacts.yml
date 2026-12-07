@@ -32,7 +32,7 @@ jobs:
         run: python3 -m unittest discover -s tests/python -p 'test_verify_scientific_artifacts.py' -v
 
       - name: Set up MATLAB R2024a
-        uses: matlab-actions/setup-matlab@f9e43010f1ae678f7cfa0542fe2a4f60f7d1ad8d # v3
+        uses: matlab-actions/setup-matlab@561cd5a9cb2e0fad85552fa38f63101ac36c8e17 # v3
         with:
           release: R2024a
           products: Simulink Optimization_Toolbox
