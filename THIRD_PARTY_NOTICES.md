@@ -27,7 +27,7 @@ GitHub-hosted repository and workflow services, if used, are provided under GitH
 - `actions/upload-artifact` commit `cf430e030ddbb5b0abf93d22962f4752f3646cd9` (v7.0.2, verified 2026-11-23), <https://github.com/actions/upload-artifact>, MIT License.
 - `actions/deploy-pages` commit `368f82528645a54fb793d4d04e342629a3f51346` (v5.0.1, verified against workflow source 2026-11-21), <https://github.com/actions/deploy-pages>, MIT License.
 - `matlab-actions/setup-matlab` commit `f9e43010f1ae678f7cfa0542fe2a4f60f7d1ad8d` (v3, reviewed 2026-10-21), <https://github.com/matlab-actions/setup-matlab>, BSD 3-Clause License.
-- `matlab-actions/run-build` commit `cf54c2229a74d57eb4e6ba1bbebd45793d37797e` (v3, reviewed 2026-10-21), <https://github.com/matlab-actions/run-build>, BSD 3-Clause License.
+- `matlab-actions/run-build` commit `00dc868bd6ab21ae754b8aab0c78889f8b11a5f0` (v3.5.0, verified 2026-12-07), <https://github.com/matlab-actions/run-build>, BSD 3-Clause License.
 
 The workflow references are pinned to the immutable commits recorded above; readable version comments remain beside the pins. Their source is not included in this repository, and the listed licenses are the upstream license classifications for the referenced actions, not a license grant for bundled code. Future updates require resolving and recording a new commit and reviewing any license change. GitHub trademarks remain the property of GitHub, Inc.; their appearance does not imply endorsement.
 
