@@ -23,7 +23,7 @@ GitHub-hosted repository and workflow services, if used, are provided under GitH
 - `actions/checkout` commit `3d3c42e5aac5ba805825da76410c181273ba90b1` (v7.0.1, reviewed 2026-10-21), <https://github.com/actions/checkout>, MIT License.
 - `actions/download-artifact` commit `9000827ccba6bdab643e8b6fd33ac0654aef8333` (v8.0.2, verified 2026-11-23), <https://github.com/actions/download-artifact>, MIT License.
 - `actions/configure-pages` commit `45bfe0192ca1faeb007ade9deae92b16b8254a0d` (v6.0.0, reviewed 2026-10-21), <https://github.com/actions/configure-pages>, MIT License.
-- `actions/upload-pages-artifact` commit `fc324d3547104276b827a68afc52ff2a11cc49c9` (v5.0.0, reviewed 2026-10-21), <https://github.com/actions/upload-pages-artifact>, MIT License.
+- `actions/upload-pages-artifact` commit `184611a949513b20f61dfa428290541c8711cfdf` (v5.0.0, reviewed 2026-10-21), <https://github.com/actions/upload-pages-artifact>, MIT License.
 - `actions/upload-artifact` commit `cf430e030ddbb5b0abf93d22962f4752f3646cd9` (v7.0.2, verified 2026-11-23), <https://github.com/actions/upload-artifact>, MIT License.
 - `actions/deploy-pages` commit `368f82528645a54fb793d4d04e342629a3f51346` (v5.0.1, verified against workflow source 2026-11-21), <https://github.com/actions/deploy-pages>, MIT License.
 - `matlab-actions/setup-matlab` commit `561cd5a9cb2e0fad85552fa38f63101ac36c8e17` (v3.2.0, verified 2026-12-07), <https://github.com/matlab-actions/setup-matlab>, BSD 3-Clause License.
