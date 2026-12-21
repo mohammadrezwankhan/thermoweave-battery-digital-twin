@@ -36,7 +36,7 @@ jobs:
           products: Simulink
 
       - name: Run core build and tests
-        uses: matlab-actions/run-build@00dc868bd6ab21ae754b8aab0c78889f8b11a5f0 # v3
+        uses: matlab-actions/run-build@76a02c0d17e75b05f096eec6f101d59da76b7ee7 # v3
         with:
           tasks: test
 
