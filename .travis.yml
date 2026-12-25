@@ -1,0 +1,13 @@
+language: python
+dist: noble
+python:
+  - "3.12"
+
+cache: pip
+
+install:
+  - python -m pip install --upgrade pip
+  - if [ -f requirements.txt ]; then python -m pip install -r requirements.txt; fi
+
+script:
+  - python -m unittest discover -s tests/python -v || python -m pytest -q tests/python
